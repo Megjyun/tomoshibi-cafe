@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>灯 / TOMOSHIBI — Coffee &amp; Bake</title>
+  <meta name="description" content="自家焙煎コーヒーと手作りケーキのカフェ。ゆっくり、ひと息を。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Shippori+Mincho+B1:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" id="header">
+    <a href="#top" class="brand" aria-label="トップへ戻る">
+      <span class="mark">灯</span>
+      <span class="wordmark">Tomoshibi</span>
+    </a>
+
+    <nav class="nav-links" aria-label="メインナビゲーション">
+      <a href="#story">こだわり</a>
+      <a href="#menu">メニュー</a>
+      <a href="#gallery">ギャラリー</a>
+      <a href="#access">アクセス</a>
+    </nav>
+
+    <a href="#access" class="header-cta">Visit Us</a>
+
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile drawer -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="モバイルメニュー">
+    <a href="#story">こだわり <span class="en">Story</span></a>
+    <a href="#menu">メニュー <span class="en">Menu</span></a>
+    <a href="#gallery">ギャラリー <span class="en">Gallery</span></a>
+    <a href="#access">アクセス <span class="en">Access</span></a>
+    <div class="mobile-foot">
+      <span>Coffee &amp; Bake</span>
+      <span>Open Daily</span>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" id="hero-section">
+    <div class="hero-media">
+      <div class="img-slot" style="width:100%;height:100%;min-height:100svh;" aria-hidden="true"></div>
+    </div>
+
+    <!-- SVG grain overlay -->
+    <svg class="hero-grain" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+      <filter id="grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain)"/>
+    </svg>
+
+    <div class="hero-inner wrap">
+      <p class="eyebrow reveal">Coffee &amp; Handmade Bake</p>
+      <h1 class="reveal d1">
+        ゆっくり、<br>ひと息を。
+        <span class="en">Tomoshibi — A Light in the City</span>
+      </h1>
+      <p class="hero-tag reveal d2">焙煎したての一杯と、今日焼き上げたケーキ。<br>街の中の、小さな灯り。</p>
+      <div class="hero-actions reveal d3">
+        <a href="#access" class="btn btn-primary">来店案内 <span class="arr">→</span></a>
+        <a href="#menu" class="btn btn-ghost">メニューを見る</a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      Scroll
+      <span class="bar"></span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       STORY / こだわり
+       ============================================================ -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow reveal">Our Story</p>
+        <h2 class="reveal d1">一杯のために、<br><span class="accent">手間を惜しまない。</span></h2>
+      </div>
+
+      <div class="story-intro">
+        <div class="copy">
+          <p class="lead reveal">豆を選び、火加減を整え、タイミングを見極める。自家焙煎の一杯には、そのすべてが宿っています。チェーンにはできない、小さな店だからできること。</p>
+          <p class="lead reveal d1">ケーキも毎朝、厨房で手作り。素材の風味を引き出すシンプルなレシピを大切にしています。コーヒーとケーキ、二つの香りが重なる時間をどうぞ。</p>
+        </div>
+        <div class="story-figure reveal d2">
+          <div class="img-slot" style="width:100%;aspect-ratio:4/5;" aria-label="焙煎・ケーキのイメージ写真"></div>
+          <span class="cap">Roast &amp; Bake, daily</span>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar reveal">
+          <span class="num">01</span>
+          <h3>自家焙煎<span class="en">Single-batch Roast</span></h3>
+          <p>産地直送の生豆を少量ずつ焙煎。毎日の状態に合わせて火入れを調整し、豆本来の個性を最大限に引き出します。</p>
+        </div>
+        <div class="pillar reveal d1">
+          <span class="num">02</span>
+          <h3>手作りの菓子<span class="en">Handmade Bake</span></h3>
+          <p>バターの香り、果物の酸み、チョコレートのコク。毎朝仕込む焼き菓子は、その日限りの一品です。</p>
+        </div>
+        <div class="pillar reveal d2">
+          <span class="num">03</span>
+          <h3>居心地の設計<span class="en">A Place to Stay</span></h3>
+          <p>照明、音楽、席の間隔。細部まで考えた空間で、あなたのペースで過ごせる場所を目指しています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       MENU
+       ============================================================ -->
+  <section class="section menu-section" id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow reveal">Menu</p>
+        <h2 class="reveal d1">今日の一杯と、<br><span class="accent">今日の焼き菓子。</span></h2>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Coffee -->
+        <div class="menu-col reveal">
+          <h3>Coffee <span class="jp">珈琲</span></h3>
+
+          <div class="menu-item">
+            <span class="name">エスプレッソ</span>
+            <span class="price">¥480</span>
+            <span class="desc">その日の豆をストレートで。深みとキレのある一杯。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">カフェラテ</span>
+            <span class="price">¥580</span>
+            <span class="desc">きめ細かいスチームミルクと、まろやかなエスプレッソ。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">ハンドドリップ</span>
+            <span class="price">¥620</span>
+            <span class="desc">豆を選んでご注文いただけます。浅煎り〜深煎り。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">カプチーノ</span>
+            <span class="price">¥580</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">アイスコーヒー</span>
+            <span class="price">¥550</span>
+            <span class="desc">急冷式。香りを閉じ込めた、すっきりとした一杯。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">コーヒー豆（100g〜）</span>
+            <span class="price">¥800〜</span>
+            <span class="desc">その日焙煎した豆をお持ち帰りいただけます。</span>
+          </div>
+
+          <p class="menu-note">※ 価格はすべて税込です。豆の販売は数量限定。売り切れの際はご容赦ください。</p>
+        </div>
+
+        <!-- Bake & More -->
+        <div class="menu-col reveal d1">
+          <h3>Bake &amp; More <span class="jp">焼き菓子</span></h3>
+
+          <div class="menu-item">
+            <span class="name">本日のケーキ</span>
+            <span class="price">¥480〜</span>
+            <span class="desc">毎朝仕込む季節のケーキ。店頭でご確認ください。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">スコーン</span>
+            <span class="price">¥320</span>
+            <span class="desc">バター香るサクほろ食感。プレーン・チョコ・季節限定。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">フィナンシェ</span>
+            <span class="price">¥280</span>
+            <span class="desc">焦がしバターとアーモンドの風味。コーヒーとの相性◎。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">クロワッサン</span>
+            <span class="price">¥350</span>
+            <span class="desc">朝9時焼き上がり。数量限定。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">チーズケーキ</span>
+            <span class="price">¥450</span>
+            <span class="desc">バスク風・濃厚でなめらかな口どけ。</span>
+          </div>
+          <div class="menu-item">
+            <span class="name">季節のタルト</span>
+            <span class="price">¥520</span>
+            <span class="desc">仕入れた果物で毎週替わります。</span>
+          </div>
+
+          <p class="menu-note">※ 焼き菓子は数量限定です。品切れの際はご了承ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       GALLERY
+       ============================================================ -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow reveal">Gallery</p>
+        <h2 class="reveal d1">灯りのある、<br><span class="accent">日常の風景。</span></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="img-slot g-wide reveal" aria-label="店内の風景"></div>
+        <div class="img-slot g-tall reveal d1" aria-label="コーヒーの写真"></div>
+        <div class="img-slot g-sq reveal d2" aria-label="ケーキの写真"></div>
+        <div class="img-slot g-sq reveal" aria-label="カウンターの写真"></div>
+        <div class="img-slot g-tall reveal d1" aria-label="窓際の席"></div>
+        <div class="img-slot g-sq reveal d2" aria-label="ディテールの写真"></div>
+        <div class="img-slot g-sq reveal" aria-label="ラテアートの写真"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ACCESS
+       ============================================================ -->
+  <section class="section access-section" id="access">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow reveal">Access</p>
+        <h2 class="reveal d1">お待ちして<br><span class="accent">います。</span></h2>
+      </div>
+
+      <div class="access-grid">
+        <!-- Info -->
+        <div class="info-col">
+          <div class="info-block reveal">
+            <p class="k">Address</p>
+            <p class="v">
+              〒000-0000<br>
+              ○○県○○市○○町 1-2-3<br>
+              <span class="sub">○○線「○○駅」徒歩3分</span>
+            </p>
+          </div>
+
+          <div class="info-block reveal d1">
+            <p class="k">Open Hours</p>
+            <table class="hours-table">
+              <tbody>
+                <tr>
+                  <td>月 – 金</td>
+                  <td>8:00 – 20:00</td>
+                </tr>
+                <tr>
+                  <td>土・日・祝</td>
+                  <td>9:00 – 21:00</td>
+                </tr>
+                <tr class="closed">
+                  <td>水曜</td>
+                  <td>定休日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="info-block reveal d2">
+            <p class="k">Contact</p>
+            <p class="v">
+              <a href="tel:000-0000-0000">000-0000-0000</a>
+              <span class="sub">お電話でのご予約はお受けしておりません</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Map (decorative SVG) -->
+        <div class="map-wrap reveal d1">
+          <!-- Grid lines -->
+          <svg class="map-grid" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <defs>
+              <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(241,232,218,0.12)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)"/>
+          </svg>
+
+          <!-- Roads -->
+          <svg class="map-roads" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            <path d="M 0 150 L 400 150" stroke="rgba(241,232,218,0.18)" stroke-width="10" fill="none"/>
+            <path d="M 200 0 L 200 300" stroke="rgba(241,232,218,0.18)" stroke-width="10" fill="none"/>
+            <path d="M 0 80 L 400 80" stroke="rgba(241,232,218,0.10)" stroke-width="5" fill="none"/>
+            <path d="M 0 220 L 400 220" stroke="rgba(241,232,218,0.10)" stroke-width="5" fill="none"/>
+            <path d="M 120 0 L 120 300" stroke="rgba(241,232,218,0.10)" stroke-width="5" fill="none"/>
+            <path d="M 300 0 L 300 300" stroke="rgba(241,232,218,0.10)" stroke-width="5" fill="none"/>
+          </svg>
+
+          <!-- Pin -->
+          <div class="map-pin">
+            <div class="dot"></div>
+            <div class="lbl">灯 / Tomoshibi</div>
+          </div>
+
+          <a href="#" class="map-cta" aria-label="地図アプリで開く">
+            Open in Maps <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="wrap">
+
+      <!-- CTA block -->
+      <div class="foot-cta">
+        <p class="eyebrow reveal">See You Soon</p>
+        <h2 class="reveal d1">今日の一杯を、<br>飲みに来ませんか。</h2>
+        <a href="#access" class="btn btn-primary reveal d2">アクセスを見る <span class="arr">→</span></a>
+      </div>
+
+      <!-- Footer grid -->
+      <div class="foot-grid">
+        <div class="foot-brand reveal">
+          <p class="mark">灯</p>
+          <p class="wordmark">Tomoshibi · Coffee &amp; Bake</p>
+          <p style="color:var(--muted);font-size:0.88rem;margin-top:16px;line-height:1.8;">街の中の、小さな灯り。<br>自家焙煎と手作りケーキの店。</p>
+        </div>
+
+        <div class="foot-col reveal d1">
+          <p class="k">Visit</p>
+          <p>〒000-0000<br>○○県○○市○○町 1-2-3</p>
+          <p style="margin-top:8px;">月–金 8:00–20:00<br>土日祝 9:00–21:00<br>水曜定休</p>
+        </div>
+
+        <div class="foot-col reveal d2">
+          <p class="k">Follow</p>
+          <div class="social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="X (Twitter)">X</a>
+            <a href="#" aria-label="Note">NOTE</a>
+          </div>
+          <a href="tel:000-0000-0000" style="margin-top:20px;">000-0000-0000</a>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="foot-bottom">
+        <p class="credit">© 2025 灯 / Tomoshibi Coffee &amp; Bake</p>
+        <p>仮称 — 店名・写真・住所は差し替え用サンプルです</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
